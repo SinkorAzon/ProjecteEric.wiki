@@ -100,6 +100,13 @@ Codi JavaScript
 Codi Html Botons Calculadora intel·ligent.  
 ![image](https://user-images.githubusercontent.com/71662908/100513748-d33c3000-316f-11eb-9daf-43c50e8fa7fb.png)
 
+Codi Css Calculadora intel·ligent.  
+![image](https://user-images.githubusercontent.com/71662908/100514187-e69cca80-3172-11eb-8e82-3f7d573af0e8.png)  
+![image](https://user-images.githubusercontent.com/71662908/100514190-f3212300-3172-11eb-8424-86f9ed86d2cc.png)  
+![image](https://user-images.githubusercontent.com/71662908/100514195-fa483100-3172-11eb-82fb-8dadee000fef.png)  
+![image](https://user-images.githubusercontent.com/71662908/100514208-02a06c00-3173-11eb-9edb-1940faf03bb0.png)  
+![image](https://user-images.githubusercontent.com/71662908/100514214-0a601080-3173-11eb-9c09-ed0ddb96c12f.png)  
+
 > 1. Funció botó Números (1, 2, 3, 4, 5, 6, 7, 8, 9, 0).  
 Codi JavaScript  
 ![image](https://user-images.githubusercontent.com/71662908/100513757-e6e79680-316f-11eb-8a4c-55e803261937.png)  
@@ -130,8 +137,50 @@ Codi JavaScript
 ![image](https://user-images.githubusercontent.com/71662908/100513819-46de3d00-3170-11eb-9123-9bce7040f47d.png)  
 
 
+***
 
+## Creació página Calculadora científica (CalcCientific.html)  
 
+***
+![image](https://user-images.githubusercontent.com/71662908/100513918-ffa47c00-3170-11eb-9cc8-2bf402acf051.png)  
+***
+Codi Html Botons Calculadora científica.  
+![image](https://user-images.githubusercontent.com/71662908/100513941-2ebaed80-3171-11eb-8753-4f8fb885cd40.png)  
+
+Codi Css Calculadora científica.  
+![image](https://user-images.githubusercontent.com/71662908/100514265-72aef200-3173-11eb-9443-0370cf1462b3.png)  
+![image](https://user-images.githubusercontent.com/71662908/100514234-354a6480-3173-11eb-91ed-ae775fadc3f5.png)  
+![image](https://user-images.githubusercontent.com/71662908/100514250-5ad76e00-3173-11eb-8d00-71102c72ce26.png)  
+![image](https://user-images.githubusercontent.com/71662908/100514262-6a56b700-3173-11eb-8310-744a5bcd5d3f.png)  
+
+> 1. Funció botó sin.
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100514087-1a2b2500-3172-11eb-96b2-150a7092fe5a.png)  
+
+> 2. Funció botó cos.
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100514096-27e0aa80-3172-11eb-8b5c-c6d0cdcd2a86.png)  
+
+> 3. Funció botó tan.
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100514130-60808400-3172-11eb-939c-1576f1371b5c.png)  
+
+> 4. Funció botó EXP.
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100514124-52326800-3172-11eb-8f6e-bc1ff1f90314.png)  
+
+> 5. Funció botó x elevat a y (x^).
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100514139-742bea80-3172-11eb-9d93-ae5d8fafd6c0.png)  
+![image](https://user-images.githubusercontent.com/71662908/100514150-89087e00-3172-11eb-8ca1-e4b9feb62a48.png)  
+
+> 6. Funció botó Arrel (sqrt).
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100514105-34650300-3172-11eb-9bd4-be3beb335653.png)  
+
+> 7. Funció botó percentatge (%).
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100514113-421a8880-3172-11eb-8de5-75ec197ff8d5.png)  
 
 
 
