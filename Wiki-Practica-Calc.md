@@ -92,9 +92,48 @@ Codi JavaScript
 
 ***
 
-## Creació página Calculadora intel·ligent (CalcN.html)  
+## Creació página Calculadora intel·ligent (CalcNormal.html)  
 
 ***
-
+![image](https://user-images.githubusercontent.com/71662908/100509642-552b5980-316e-11eb-9de0-13e7056346c9.png)  
 ***
+Codi Html Botons Calculadora intel·ligent.  
+![image](https://user-images.githubusercontent.com/71662908/100513748-d33c3000-316f-11eb-9daf-43c50e8fa7fb.png)
+
+> 1. Funció botó Números (1, 2, 3, 4, 5, 6, 7, 8, 9, 0).  
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100513757-e6e79680-316f-11eb-8a4c-55e803261937.png)  
+
+> 2. Funció botó Operadors (+, -, x, /).  
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100513774-054d9200-3170-11eb-8a1b-0f9e4b4834bf.png)  
+
+> 3. Funció botó Clear (C).  
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100513787-17c7cb80-3170-11eb-8a45-a1f6b2ceb86f.png)  
+![image](https://user-images.githubusercontent.com/71662908/100513795-26ae7e00-3170-11eb-95e2-bb1982372c00.png)  
+
+> 4. Funció botó Retroces (Rtr).  
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100513843-65443880-3170-11eb-93a4-cc9eeb576763.png)  
+
+> 5. Funció botó Invertir Signe (+, -).  
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100513826-53629580-3170-11eb-8e24-c2a228ed7391.png)  
+
+> 6. Funció botó coma (,).  
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100513809-39c14e00-3170-11eb-89db-d857a9677c0a.png)  
+  
+> 7. Funció botó igual (=).  
+Codi JavaScript  
+![image](https://user-images.githubusercontent.com/71662908/100513819-46de3d00-3170-11eb-9123-9bce7040f47d.png)  
+
+
+
+
+
+
+
+
 
